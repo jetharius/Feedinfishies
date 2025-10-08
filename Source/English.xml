@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <FF.FishDamageMultiplier>Fish damage multiplier</FF.FishDamageMultiplier>
+  <FF.PopulationGrowthRate>Fish population growth rate</FF.PopulationGrowthRate>
+  <FF.FishTickRate>Fish feeding rate (lower is faster)</FF.FishTickRate>
+  <FF.ShowFishMotes>Show fish ripples (visual effects, subtle)</FF.ShowFishMotes>
+  <FF.DebugLogging>Debug logging</FF.DebugLogging>
+</LanguageData>

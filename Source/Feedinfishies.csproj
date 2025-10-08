@@ -66,5 +66,8 @@
     </Compile>
     <Compile Include="settings.cs" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Include="English.xml" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -81,7 +81,7 @@ namespace FeedinFishies
                 if (!string.IsNullOrEmpty(__result) && !__result.EndsWith("\n"))
                     sb.AppendLine();
 
-                sb.AppendLine("Deteriorating: Fish are feeding on this.");
+                sb.AppendLine("FF.FeedingOnItem".Translate());
 
                 __result = sb.ToString().TrimEnd();
             }

@@ -45,28 +45,29 @@ namespace FeedinFishies
             settings = GetSettings<FeedinFishiesSettings>();
         }
 
-        public override string SettingsCategory() => "Feedin Fishies!";
+        public override string SettingsCategory() => "FF.ModCategory".Translate();
 
         public override void DoSettingsWindowContents(Rect inRect)
         {
             Listing_Standard list = new Listing_Standard();
             list.Begin(inRect);
 
-            list.Label($"Fish damage multiplier: {settings.fishDamageMultiplier:F2}");
-            settings.fishDamageMultiplier = list.Slider(settings.fishDamageMultiplier, 0f, 5f);
+            list.Label($"{"FF.FishDamageMultiplier".Translate()}: {settings.fishDamageMultiplier:F2}");
+            settings.fishDamageMultiplier = list.Slider(settings.fishDamageMultiplier, 0.1f, 5f);
             list.Gap();
 
-            list.Label("Fish population growth rate: " + settings.populationGrowthRate.ToString("F2"));
-            settings.populationGrowthRate = list.Slider(settings.populationGrowthRate, 0f, 5f);
+            list.Label($"{"FF.PopulationGrowthRate".Translate()}: {settings.populationGrowthRate:F2}");
+            settings.populationGrowthRate = list.Slider(settings.populationGrowthRate, 0.1f, 5f);
             list.Gap();
 
-            list.Label("Fish feeding rate (lower is faster): " + settings.fishiesTickRate.ToString("F2"));
+            list.Label($"{"FF.FishTickRate".Translate()}: {settings.fishiesTickRate:F2}");
             settings.fishiesTickRate = list.Slider(settings.fishiesTickRate, 0.5f, 10f);
 
-            list.CheckboxLabeled("Show fish ripples (visual effects, they are subtle and don't show up on swamp)", ref settings.showFishMotes);
+            list.CheckboxLabeled("FF.ShowFishMotes".Translate(), ref settings.showFishMotes);
             list.Gap();
 
-            list.CheckboxLabeled("Debug logging", ref settings.fishiesDebug);
+            list.CheckboxLabeled("FF.DebugLogging".Translate(), ref settings.fishiesDebug);
+
 
             list.End();
             base.DoSettingsWindowContents(inRect);
